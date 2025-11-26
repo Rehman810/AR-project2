@@ -1,0 +1,7 @@
+{
+  "name": "YOLO AR Plate Detector",
+  "description": "Real-time augmented reality number plate detection using YOLO and ONNX Runtime Web.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
